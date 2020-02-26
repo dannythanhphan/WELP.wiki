@@ -16,17 +16,22 @@
 * index on session_token, unique: true
 ## `business`
 
-| column name      | data type | details               |
-|------------------|-----------|-----------------------|
-| `id`             | integer   | not null, primary key |
-| `name`           | string    | not null              |
-| `categories`     | string    | not null              |
-| `business_phone` | integer   | not null, unique      |
-| `url`            | string    | unique                |
-| `street_address` | string    | not null              |
-| `email`          | string    | not null              |
-| `created_at`     | datetime  | not null              |
-| `updated_at`     | datetime  | not null              |
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| id             | integer   | not null, primary key |
+| name           | string    | not null              |
+| categories     | string    | not null              |
+| business_phone | integer   | not null, unique      |
+| url            | string    | unique                |
+| city           | string    | not null              |
+| state          | string    | not null              |
+| street_address | string    | not null              |
+| zip_code       | integer   | not null              |
+| email          | string    | not null              |
+| lat            | integer   |                       |
+| long           | integer   |                       |
+| created_at     | datetime  | not null              |
+| updated_at     | datetime  | not null              |
 
 ## `review`
 
