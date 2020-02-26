@@ -105,8 +105,9 @@
     }
     errors: {
         login: ["Incorrect username/password combination"],
-        biz: ["Name cannot be blank.", "You must pick a category", "Phone number cannot be blank", "city cannot be blank",
-                "State cannot be blank", "Street address cannot be blank", "Please enter a zip code", "Please enter your email"],
+        biz: ["Name cannot be blank.", "You must pick a category", "Phone number cannot be blank", 
+              "city cannot be blank", "State cannot be blank", "Street address cannot be blank", 
+              "Please enter a zip code", "Please enter your email"],
         review: ["You must rate this business", "Please write a review of this business"]
     }
 }
