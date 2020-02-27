@@ -20,4 +20,4 @@
 * GET /api/reviews - Returns the reviews
 * POST /api/reviews - Creates a review from a user that is logged in to the specific business
 * PATCH /api/review/:reviewId - Updates the user's review
-* DELETE /api/review/:reviewId
+* DELETE /api/review/:reviewId - Deletes the user's review
