@@ -30,9 +30,10 @@
 | email          | string    | not null              |
 | lat            | integer   |                       |
 | long           | integer   |                       |
+| owner_id       | integer   | not null, unique      |
 | created_at     | datetime  | not null              |
 | updated_at     | datetime  | not null              |
-
+* index on `owner_id`
 ## `review`
 
 | column name   | data type | details                        |
