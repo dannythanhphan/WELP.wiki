@@ -16,9 +16,9 @@ The following routes will be in App.jsx and will render the components between `
 * `/search`
   * `BusinessIndex`
     * `BusinessIndexItem`
-* `/biz/:bizId
+* `/biz/:bizId`
   * `BusinessShow`
   * `ReviewIndex`
-* `/user/:userId
+* `/user/:userId`
   * `ProfilePage`
   * `ReviewIndex`
