@@ -45,5 +45,5 @@
 | `body`        | string    | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
-* business_id references `business`
-* user_id references `users`
+* `business_id` references `business`
+* `user_id` references `users`
