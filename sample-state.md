@@ -1,4 +1,4 @@
-```Javascript```
+```Javascript
 {
     entities: {
         users: {
@@ -111,3 +111,4 @@
         review: ["You must rate this business", "Please write a review of this business"]
     }
 }
+```
